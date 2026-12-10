@@ -1,0 +1,9 @@
+# ملف الفيديو الكامل أكبر من حد GitHub (100MB) — يُرفع على YouTube مباشرة
+videos/how-to-get-rich-1080p-YOUTUBE.mp4
+
+# ملفات مؤقتة
+.ffwork/
+.pp/
+__pycache__/
+*.pyc
+.cache/
