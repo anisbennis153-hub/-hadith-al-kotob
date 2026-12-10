@@ -7,3 +7,6 @@ videos/how-to-get-rich-1080p-YOUTUBE.mp4
 __pycache__/
 *.pyc
 .cache/
+
+# اعتمادات الاعتماد — لا تُرفع أبدًا
+.local/
