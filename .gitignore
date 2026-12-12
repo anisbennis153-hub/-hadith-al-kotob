@@ -10,3 +10,9 @@ __pycache__/
 
 # اعتمادات الاعتماد — لا تُرفع أبدًا
 .local/
+
+# فيديوهات الكتب الكبيرة — تُرفع على Release لا في المستودع
+videos/fustuq-theory-1080p-YOUTUBE.mp4
+videos/fustuq-theory-720p.mp4
+videos/how-to-get-rich-720p.mp4
+audio/fustuq/
