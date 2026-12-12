@@ -30,12 +30,14 @@
 
 ### 🆕 الكتاب الحادي عشر — أفكار صغيرة لحياة كبيرة (33:14)
 
-| الملف | الدقة | الاستخدام |
-|---|---|---|
-| `small-ideas-big-life-1080p-YOUTUBE.mp4` | 1920×1080 | للنشر على يوتيوب |
-| `small-ideas-big-life-720p.mp4` | 1280×720 | نسخة خفيفة |
+**الرابط المباشر:** https://github.com/anisbennis153-hub/-hadith-al-kotob/releases/tag/v3.0-ideas
 
-**الصوت الكامل:** `audio/kabira-full.mp3` — والمقاطع الخمسة عشر في `audio/kb/`.
+| الملف | الحجم | الدقة | التنزيل |
+|---|---|---|---|
+| `small-ideas-big-life-1080p-YOUTUBE.mp4` | 349 م.ب | 1920×1080 | [تنزيل](https://github.com/anisbennis153-hub/-hadith-al-kotob/releases/download/v3.0-ideas/small-ideas-big-life-1080p-YOUTUBE.mp4) |
+| `small-ideas-big-life-720p.mp4` | 130 م.ب | 1280×720 | [تنزيل](https://github.com/anisbennis153-hub/-hadith-al-kotob/releases/download/v3.0-ideas/small-ideas-big-life-720p.mp4) |
+
+**الصوت الكامل:** [kabira-full.mp3](https://raw.githubusercontent.com/anisbennis153-hub/-hadith-al-kotob/main/audio/kabira-full.mp3) — 33:14
 
 **بديل: أعد بناء الفيديو من المصادر** (الصوت الكامل موجود داخل المستودع):
 ```bash
