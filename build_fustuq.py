@@ -10,7 +10,7 @@ import os, sys, subprocess, tempfile, wave, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-BG = ROOT / 'assets/vid/bg-fustuq.png'
+BG = ROOT / 'assets/vid/bg2.png'
 AUDIO = ROOT / 'audio/fustuq-full.mp3'
 FPS = 25
 DUR = 3448.8            # 57:28.8
@@ -20,7 +20,7 @@ X0, Y0, X1, Y1 = 300, 946, 1620, 1040
 PW, PH = X1 - X0, Y1 - Y0
 N_BARS, PAD, GAP = 64, 34, 5
 BW = (PW - PAD * 2 - GAP * (N_BARS - 1)) / N_BARS
-CORAL, TEAL, GOLD = (222, 92, 84), (38, 122, 116), (214, 162, 78)
+CORAL, TEAL, GOLD = (86, 112, 62), (52, 78, 44), (176, 150, 108)
 
 
 def ff():
