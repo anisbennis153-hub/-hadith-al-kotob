@@ -18,12 +18,12 @@
 
 ### 🆕 الكتاب العاشر — نظرية الفستق (57:29)
 
-الرابط سيُضاف بعد الرفع على Release `v2.0-fustuq`.
+**الرابط المباشر:** https://github.com/anisbennis153-hub/-hadith-al-kotob/releases/tag/v2.0-fustuq
 
-| الملف | الدقة | الاستخدام |
-|---|---|---|
-| `fustuq-theory-1080p-YOUTUBE.mp4` | 1920×1080 | للنشر على يوتيوب |
-| `fustuq-theory-720p.mp4` | 1280×720 | نسخة خفيفة |
+| الملف | الحجم | الدقة | الاستخدام | التنزيل |
+|---|---|---|---|---|
+| `fustuq-theory-1080p-YOUTUBE.mp4` | 226 م.ب | 1920×1080 | **للنشر على يوتيوب** | [تنزيل](https://github.com/anisbennis153-hub/-hadith-al-kotob/releases/download/v2.0-fustuq/fustuq-theory-1080p-YOUTUBE.mp4) |
+| `fustuq-theory-720p.mp4` | 124 م.ب | 1280×720 | نسخة خفيفة | [تنزيل](https://github.com/anisbennis153-hub/-hadith-al-kotob/releases/download/v2.0-fustuq/fustuq-theory-720p.mp4) |
 
 **الحلقات العشر منفصلة:** `audio/مقطع-01.mp3 … مقطع-10.mp3` — الفهرس الكامل في
 `audio/فهرس-نظرية-الفستق.md`.
